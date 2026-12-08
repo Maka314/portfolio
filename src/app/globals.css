@@ -3,7 +3,11 @@
 @tailwind utilities;
 
 .hero_heading {
-  @apply relative z-20 mx-auto max-w-7xl bg-gradient-to-b from-neutral-800 via-neutral-700 to-neutral-700 bg-clip-text py-6 text-center text-4xl font-semibold text-transparent md:text-4xl lg:text-6xl dark:from-neutral-800 dark:via-white dark:to-white;
+  @apply relative z-20 mx-auto max-w-7xl py-6 text-center text-4xl font-semibold md:text-4xl lg:text-6xl;
+}
+
+.hero_heading_text {
+  @apply bg-gradient-to-b from-neutral-800 via-neutral-700 to-neutral-700 bg-clip-text text-transparent dark:from-neutral-800 dark:via-white dark:to-white;
 }
 
 /* WordPress content enhancements */
